@@ -1,9 +1,9 @@
 <!doctype html>
 <!--
   MapGauge privacy policy, as served on the website. Every claim here must match the extension that is
-  LIVE in the Chrome Web Store. This file holds the 1.4.0 text (1.3.0 plus the competitors' attributes kept for Profile
-  completeness), the same sections as docs/privacy.html: deploy it (npm run site:deploy -- --push) at the 1.4.0 upload,
-  not before (see HANDOFF.md). Until then the live site keeps the 1.3.0 text.
+  LIVE in the Chrome Web Store. This file holds the 1.5.0 text (1.4.0 plus the Results on a map positions and tiles and
+  the free Pro reports), the same sections as docs/privacy.html: deploy it (npm run site:deploy -- --push) at the 1.5.0 upload,
+  not before (see HANDOFF.md). Until then the live site keeps the 1.4.0 text.
   Update the page (and "Last updated") BEFORE shipping any change that adds a permission, stored data or
   a network request.
 -->
@@ -14,7 +14,7 @@
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
   <title>MapGauge Privacy Policy</title>
-  <meta name="description" content="Without an account, MapGauge sends nothing to any server: no analytics, no tracking. An account (email sign-in) is needed only for Grid scan and Restore Pro.">
+  <meta name="description" content="Without an account, MapGauge sends nothing to any server: no analytics, no tracking. An account (email sign-in) is needed only for Grid scan, free Pro reports and Restore Pro.">
   <link rel="icon" href="assets/icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/icon-128.png">
   <link rel="stylesheet" href="assets/tokens.css">
@@ -35,10 +35,10 @@
 
   <main id="main" class="policy">
     <h1>Privacy Policy</h1>
-    <p class="muted">Last updated: November 29, 2026 · applies to the MapGauge Chrome extension 1.4.0, Free and Pro plans</p>
+    <p class="muted">Last updated: November 30, 2026 · applies to the MapGauge Chrome extension 1.5.0, Free and Pro plans</p>
 
     <div class="summary">
-      <p><strong>Without an account, MapGauge sends nothing to any server.</strong> There are no analytics and no tracking. Your audits, saved reports and the Rank log stay in your browser only, with or without an account. An account (sign-in with an emailed code) is needed only for Grid scan and to unlock Pro with Restore Pro; MapGauge then keeps your email address and the data listed in <a href="#account">Your account and MapGauge's server</a>. A Pro licence key pasted on MapGauge's Pro page is checked with Gumroad, as described below.</p>
+      <p><strong>Without an account, MapGauge sends nothing to any server.</strong> There are no analytics and no tracking. (One exception: with an active Pro licence key, the Results on a map card loads map tiles from MapGauge's own server, with no token; see <a href="#account">Your account and MapGauge's server</a>.) Your audits, saved reports and the Rank log stay in your browser only, with or without an account. An account (sign-in with an emailed code) is needed only for Grid scan, for free Pro reports and to unlock Pro with Restore Pro; MapGauge then keeps your email address and the data listed in <a href="#account">Your account and MapGauge's server</a>. A Pro licence key pasted on MapGauge's Pro page is checked with Gumroad, as described below.</p>
     </div>
 
     <section class="card" id="reads">
@@ -58,8 +58,8 @@
       <h2>What MapGauge stores in your browser</h2>
       <p>When you click <strong>Audit profile</strong> on a business, MapGauge saves an audit report. The toolbar popup shows your most recent reports from the same list. MapGauge also keeps the Rank log and the other items below. All of it stays on your device.</p>
       <ul>
-        <li><strong>What a report holds:</strong> the business's public details listed above, the time you saved it, and the address of the Google Maps page you were on (so you can reopen it). That address can include your search words and the map area you were looking at.</li>
-        <li><strong>For the Compare tab:</strong> if you opened the business from a search, the report also keeps your search words, the business's position in that search, and for the first 20 other businesses in the results their public name, categories, rating, review count, photo count, opening hours, website, phone, whether it is a hotel, whether Google shows it as unclaimed, its Google ID, and the attributes it has set (for example payment and accessibility options), for Profile completeness. All of this stays in your browser on your computer; nothing is sent anywhere.</li>
+        <li><strong>What a report holds:</strong> the business's public details listed above, the time you saved it, whether Google showed you its signed-out limited view (so the report can say so), and the address of the Google Maps page you were on (so you can reopen it). That address can include your search words and the map area you were looking at.</li>
+        <li><strong>For the Compare tab:</strong> if you opened the business from a search, the report also keeps your search words, the business's position in that search, and for the first 20 other businesses in the results their public name, categories, rating, review count, photo count, opening hours, website, phone, whether it is a hotel, whether Google shows it as unclaimed, its Google ID, its position on the map (for the Results on a map card), and the attributes it has set (for example payment and accessibility options), for Profile completeness. All of this stays in your browser on your computer; nothing of it is sent anywhere. The map behind the Results on a map card loads map tiles of that area from MapGauge's own server only when the business is Pro for you (Pro, or one of the first 3 businesses your account audited); otherwise the card is a plain drawing and nothing is requested. The businesses and their positions are never sent.</li>
         <li><strong>For the review audit:</strong> if you loaded reviews on the business's Reviews tab before clicking Audit, the report also keeps up to 1,000 of them, each with only the dates, star rating and whether the owner replied listed above.</li>
         <li><strong>Rank log:</strong> where a business appeared in your own Google Maps searches. It is kept for each business you open after a search, and on every search for up to 10 businesses you turn on with "Log this business in my searches" on their report's Rank tab (MapGauge keeps those businesses' Google IDs to know which ones). Each entry holds your search words, the business's position in the results Google had loaded for you (or "not found"), how many results were loaded, when it was first and last seen, and a random ID for that search, under the business's Google ID. MapGauge reads it only from results Google already loaded; it makes no search and sends nothing. At most 50 entries per business and 100 businesses (plus those you turn on); nothing is deleted to make room: when a business's log or the whole log is full, new searches aren't logged until you clear one. <strong>Clear log</strong> on a business's Rank tab deletes its entries.</li>
         <li><strong>Sign-in (only if you sign in):</strong> your session token, the email address you signed in with, and the server's last answer about your account (Free or Pro, points left or whether your free scan is used, number of devices, and where your Pro comes from), so the report and the popup can show them. Signing out, or the server saying the session has ended, deletes them.</li>
@@ -67,10 +67,13 @@
         <li><strong>Last Grid scan (only if you run one):</strong> for each business, its last scan, so its Rank tab shows it again and a scan still running when you closed the page picks up again. It holds the scan's ID, your keyword, the grid size and area, when it started and whether it finished, and for each grid point its map position, the business's position there (or "not in the top 20") and the up to 20 businesses Google Maps showed there (their public name, rating, review count, map position and Google IDs). Only what MapGauge's server sent back. Each scan is tagged with a SHA-256 hash of the account's email address (a fingerprint, not the address), so it is shown only to the account that ran it, never to another account or while signed out. At most 20 businesses; the oldest scan goes first, and a new scan of the same business replaces its last one.</li>
         <li><strong>Grid scan setup:</strong> the grid size, area and km/mi you chose last, so your next scan starts from them. One setting for all businesses; nothing about the business.</li>
         <li><strong>Theme:</strong> your choice of System, Light or Dark for MapGauge's pages.</li>
+        <li><strong>Free Pro reports (only if you sign in):</strong> how many free Pro reports are left and, for each business included, its trial key (a one-way SHA-256 hash of its Google ID, never the ID itself), to show them on the report. Only for showing: a business opens as Pro only when MapGauge's server says it is included. Deleted when you sign out.</li>
+        <li><strong>New audits (until the browser closes):</strong> the random IDs of reports opened by an audit you just started on Google Maps and not yet counted as a free Pro report, in Chrome's session storage. Removed once counted, and when you close the browser.</li>
         <li><strong>Compares used today:</strong> the date and how many compares you used on it (Free includes 3 a day). This count stays on your computer.</li>
         <li><strong>Pro licence (only if you paste a key on MapGauge's Pro page):</strong> your licence key, whether Gumroad said it is active (or why not, for example "refunded"), and when it was last checked. Removing the key on MapGauge's Pro licence page deletes it.</li>
         <li><strong>PDF branding (Pro, only if you set it):</strong> the logo picture, company name and contact line you enter on MapGauge's Pro page, to print them at the top of your PDF reports. They are never sent anywhere; <strong>Clear all</strong> on that page deletes them.</li>
         <li><strong>First-time tip:</strong> whether you closed the "Your score is ready" tip on Google Maps, so it isn't shown again.</li>
+        <li><strong>What's new:</strong> the version whose "What's new" page you closed with <strong>Got it</strong>, so it isn't shown again and the popup's "New" mark goes.</li>
         <li><strong>Audit profile bar:</strong> whether you collapsed MapGauge's bar at the bottom of the business panel on Google Maps to its small score, so it stays that way.</li>
         <li><strong>Self-check:</strong> for the last 100 search results and the last 100 businesses you opened on Google Maps, only which details MapGauge could read (for example "website: read, phone: read"), and the time the last one was seen. Never a business's name, its ID or your search, so it can't tell which businesses you saw. MapGauge's self-check page uses it to show whether MapGauge still reads Google Maps correctly. It is kept in <code>chrome.storage.session</code>, in memory only, and deleted when Chrome closes or when you click <strong>Clear and start again</strong> on that page.</li>
         <li><strong>Where:</strong> in <code>chrome.storage.local</code>, the extension's own storage on your computer (the self-check in <code>chrome.storage.session</code>, as above). It isn't synced to your Google account or sent anywhere, except what the requests below send.</li>
@@ -102,8 +105,8 @@
           <thead><tr><th scope="col">When</th><th scope="col">Requests</th></tr></thead>
           <tbody>
             <tr><td>No account, no licence key</td><td><strong>None.</strong> All code, icons and data ship inside the extension. Nothing is downloaded or uploaded.</td></tr>
-            <tr><td>Signed in</td><td>Requests to MapGauge's own server at <code>https://api.mapgauge.workers.dev</code>: to sign in, to show your account, for Grid scan and its history, and for Restore Pro. What each one sends and what the server keeps are in <a href="#account">Your account and MapGauge's server</a> below.</td></tr>
-            <tr><td>Pro licence key on MapGauge's Pro page</td><td><code>POST https://api.gumroad.com/v2/licenses/verify</code>, which sends Gumroad your licence key and MapGauge's Pro product ID, nothing else (no reports, no businesses, no browsing data). It is sent when you click <strong>Activate</strong> or <strong>Check now</strong>, and at most once a day while you use MapGauge (when Chrome starts or when you click Audit profile), so a cancelled or refunded licence stops unlocking Pro. Gumroad answers whether the licence is active; its privacy policy applies to the request.</td></tr>
+            <tr><td>Signed in</td><td>Requests to MapGauge's own server at <code>https://api.mapgauge.workers.dev</code>: to sign in, to show your account, for Grid scan and its history, for free Pro reports and the map behind the Results on a map card of an included business, and for Restore Pro. What each one sends and what the server keeps are in <a href="#account">Your account and MapGauge's server</a> below.</td></tr>
+            <tr><td>Pro licence key on MapGauge's Pro page</td><td><code>POST https://api.gumroad.com/v2/licenses/verify</code>, which sends Gumroad your licence key and MapGauge's Pro product ID, nothing else (no reports, no businesses, no browsing data). It is sent when you click <strong>Activate</strong> or <strong>Check now</strong>, and at most once a day while you use MapGauge (when Chrome starts or when you click Audit profile), so a cancelled or refunded licence stops unlocking Pro. Gumroad answers whether the licence is active; its privacy policy applies to the request. While Pro is active, the Results on a map card also loads map tiles from MapGauge's own server (<code>GET /v1/tiles/basemap.pmtiles</code>, no token), with or without an account.</td></tr>
           </tbody>
         </table>
       </div>
@@ -132,7 +135,9 @@
             <tr><td><code>GET</code> and <code>POST /v1/scans/&hellip;/notes</code>, <code>DELETE /v1/notes/&hellip;</code></td><td>When you open the trend chart, save a note or delete one (Pro)</td><td>Your session token, the scan's ID, and for a new note its date and text (up to 200 characters).</td></tr>
             <tr><td><code>POST /v1/account/restore</code></td><td>When you click <strong>Look up my purchase</strong> in Restore Pro</td><td>Your session token only. The server looks up the purchase by your account's own email address.</td></tr>
             <tr><td><code>POST /v1/account/licence</code></td><td>When you click <strong>Activate with licence key</strong> in Restore Pro</td><td>Your session token and the licence key you typed.</td></tr>
-            <tr><td><code>GET /v1/tiles/basemap.pmtiles</code></td><td>When the Grid scan map is shown on the Rank tab</td><td>Requests for parts of the map file (OpenStreetMap data from Protomaps). No token. The parts asked for show which area the map shows.</td></tr>
+            <tr><td><code>GET /v1/trial</code></td><td>When you open a report while signed in on the Free plan</td><td>Your session token. The answer is how many free Pro reports are left and the trial keys of the businesses included.</td></tr>
+            <tr><td><code>POST /v1/trial/unlock</code></td><td>When an audit you start on Google Maps opens a report, signed in on the Free plan (never for a saved report or a reload)</td><td>Your session token and the business's trial key: a one-way SHA-256 hash of its Google ID, never the ID, its name or anything else about it.</td></tr>
+            <tr><td><code>GET /v1/tiles/basemap.pmtiles</code></td><td>When a map is shown: the Grid scan map on the Rank tab, or the Results on a map card for a business that is Pro for you (Pro, or one of your first 3 audited businesses)</td><td>Requests for parts of the map file (OpenStreetMap data from Protomaps). No token. The parts asked for show which area the map shows.</td></tr>
           </tbody>
         </table>
       </div>
@@ -155,6 +160,7 @@
         <li><strong>Sessions:</strong> a SHA-256 hash of the session token (never the token itself) and the device ID. Deleted after 30 days, or ended at once when you sign out.</li>
         <li><strong>Devices:</strong> each device ID used with your account and when it was first and last seen, to count your active devices (seen in the last 30 days) and to give one free scan per device. Kept with your account.</li>
         <li><strong>Pro:</strong> for a linked purchase, a SHA-256 hash of its licence key (never the key itself), Gumroad's sale ID, whether it is active (or why not), its points period and when it was last checked. Kept with your account.</li>
+        <li><strong>Free Pro reports:</strong> the trial key of each business included for your account (a one-way hash, never its Google ID), the device ID of the audit and when. They never expire, so these are kept with your account.</li>
         <li><strong>Points and the free scan:</strong> the points each scan charged and refunded (failed spots give their points back), and which account, device ID and business (Google CID) used the free scan. Kept with your account.</li>
         <li><strong>Grid scan results, 90 days:</strong> each point's position, result state, the business's position there and the up to 20 results DataForSEO returned. Your earlier scans can be shown again and compared during that time; a repeat of the same scan within 24 hours shows the saved answer without using points.</li>
         <li><strong>Grid scan settings, 12 months:</strong> the keyword, map position, grid size, area, country and the business's Google IDs, then removed; after that a scan keeps only its ID, your account, its number of points, its cost and its date, for 13 months.</li>

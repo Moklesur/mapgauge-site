@@ -23,8 +23,13 @@
   --mg-ok:   #B45309;  --mg-ok-soft:   #FDF3E3;
   --mg-bad:  #B91C1C;  --mg-bad-soft:  #FBEAEA;
   --mg-star: #D97706;
+  --mg-bench: #5FB8AC; /* the Area benchmark's bars (Compare tab): not text, so no contrast pair */
   /* A competitor's pin on the Grid scan map: apart from the brand and the rank colours */
   --mg-pin: #7C3AED; --mg-on-pin: #FFFFFF;
+  /* The Results map's pins (Compare tab), by rank group: deep fills with a white number and border, the same in both
+     themes, so they read on any map colour. 11+ is a dark grey, apart from the roads. */
+  --mg-rank-top3: #157D3C; --mg-rank-top10: #B45309; --mg-rank-rest: #4B5563; --mg-on-rank: #FFFFFF;
+  --mg-rank-shadow: 0 1px 2px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.25); /* lifts a pin off any map colour */
 
   /* Type: system fonts only (no remote fonts inside the extension) */
   --mg-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
