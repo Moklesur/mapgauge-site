@@ -1,9 +1,9 @@
 <!doctype html>
 <!--
   MapGauge privacy policy, as served on the website. Every claim here must match the extension that is
-  LIVE in the Chrome Web Store. This file holds the 1.5.0 text (1.4.0 plus the Results on a map positions and tiles and
-  the free Pro reports), the same sections as docs/privacy.html: deploy it (npm run site:deploy -- --push) at the 1.5.0 upload,
-  not before (see HANDOFF.md). Until then the live site keeps the 1.4.0 text.
+  LIVE in the Chrome Web Store. This file holds the 1.6.0 text (1.5.0 plus "+ One spot": the standalone check and
+  the extra spots kept with a scan), the same sections as docs/privacy.html: deploy it (npm run site:deploy -- --push) at the
+  1.6.0 upload, not before (see HANDOFF.md). Until then the live site keeps the 1.5.0 text.
   Update the page (and "Last updated") BEFORE shipping any change that adds a permission, stored data or
   a network request.
 -->
@@ -35,7 +35,7 @@
 
   <main id="main" class="policy">
     <h1>Privacy Policy</h1>
-    <p class="muted">Last updated: November 30, 2026 · applies to the MapGauge Chrome extension 1.5.0, Free and Pro plans</p>
+    <p class="muted">Last updated: December 2, 2026 · applies to the MapGauge Chrome extension 1.6.0, Free and Pro plans</p>
 
     <div class="summary">
       <p><strong>Without an account, MapGauge sends nothing to any server.</strong> There are no analytics and no tracking. (One exception: with an active Pro licence key, the Results on a map card loads map tiles from MapGauge's own server, with no token; see <a href="#account">Your account and MapGauge's server</a>.) Your audits, saved reports and the Rank log stay in your browser only, with or without an account. An account (sign-in with an emailed code) is needed only for Grid scan, for free Pro reports and to unlock Pro with Restore Pro; MapGauge then keeps your email address and the data listed in <a href="#account">Your account and MapGauge's server</a>. A Pro licence key pasted on MapGauge's Pro page is checked with Gumroad, as described below.</p>
@@ -72,9 +72,9 @@
         <li><strong>Compares used today:</strong> the date and how many compares you used on it (Free includes 3 a day). This count stays on your computer.</li>
         <li><strong>Pro licence (only if you paste a key on MapGauge's Pro page):</strong> your licence key, whether Gumroad said it is active (or why not, for example "refunded"), and when it was last checked. Removing the key on MapGauge's Pro licence page deletes it.</li>
         <li><strong>PDF branding (Pro, only if you set it):</strong> the logo picture, company name and contact line you enter on MapGauge's Pro page, to print them at the top of your PDF reports. They are never sent anywhere; <strong>Clear all</strong> on that page deletes them.</li>
-        <li><strong>First-time tip:</strong> whether you closed the "Your score is ready" tip on Google Maps, so it isn't shown again.</li>
+        <li><strong>First-time tip:</strong> whether you closed the "Audit this profile" tip on Google Maps, so it isn't shown again.</li>
         <li><strong>What's new:</strong> the version whose "What's new" page you closed with <strong>Got it</strong>, so it isn't shown again and the popup's "New" mark goes.</li>
-        <li><strong>Audit profile bar:</strong> whether you collapsed MapGauge's bar at the bottom of the business panel on Google Maps to its small score, so it stays that way.</li>
+        <li><strong>Audit profile bar:</strong> whether you collapsed MapGauge's bar at the bottom of the business panel on Google Maps to a small button, so it stays that way.</li>
         <li><strong>Self-check:</strong> for the last 100 search results and the last 100 businesses you opened on Google Maps, only which details MapGauge could read (for example "website: read, phone: read"), and the time the last one was seen. Never a business's name, its ID or your search, so it can't tell which businesses you saw. MapGauge's self-check page uses it to show whether MapGauge still reads Google Maps correctly. It is kept in <code>chrome.storage.session</code>, in memory only, and deleted when Chrome closes or when you click <strong>Clear and start again</strong> on that page.</li>
         <li><strong>Where:</strong> in <code>chrome.storage.local</code>, the extension's own storage on your computer (the self-check in <code>chrome.storage.session</code>, as above). It isn't synced to your Google account or sent anywhere, except what the requests below send.</li>
         <li><strong>How many:</strong> at most 50 reports. Auditing the same business again replaces its old report, and the oldest report is removed when a new one would go past 50.</li>
@@ -115,7 +115,7 @@
 
     <section class="card" id="account">
       <h2>Your account and MapGauge's server</h2>
-      <p id="grid-scan">Grid scan checks where a business ranks on Google Maps across a grid of points around it (5&times;5 or 7&times;7). The searches can't run in your browser, so MapGauge's own server runs them for you through <strong>DataForSEO</strong>, a search data provider. Grid scan needs an account: a Free account gets one 5&times;5 scan, and Pro gets a monthly number of points (one point is one grid search). The server runs on <strong>Cloudflare</strong> Workers at <code>https://api.mapgauge.workers.dev</code>: Cloudflare is the hosting provider that receives and processes these requests for MapGauge, and stores the server's data listed below (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>).</p>
+      <p id="grid-scan">Grid scan checks where a business ranks on Google Maps across a grid of points around it (5&times;5 or 7&times;7). The searches can't run in your browser, so MapGauge's own server runs them for you through <strong>DataForSEO</strong>, a search data provider. Grid scan needs an account: a Free account gets one 5&times;5 scan, and Pro gets a monthly number of points (one point is one grid search). With Pro you can also check a single place you click on the map ("+ One spot", 1 point); it is sent, run and kept exactly like a grid scan, and it must be within 30&nbsp;km of the business. On a finished scan's map, "+ One spot" adds one more place to that scan (1 point): the server runs one search there and keeps the result with the scan, for as long as the scan's results are kept. The server runs on <strong>Cloudflare</strong> Workers at <code>https://api.mapgauge.workers.dev</code>: Cloudflare is the hosting provider that receives and processes these requests for MapGauge, and stores the server's data listed below (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>).</p>
 
       <h3>Your email address</h3>
       <p>MapGauge collects your email address only to sign you in and to match a Pro purchase to your account. You sign in with a 6-digit code, sent to your address through <strong>Resend</strong>, MapGauge's email provider (<a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener">Resend's privacy policy</a>). A code works once, for 10 minutes. The server keeps your address as you typed it and in a normalised form (lower case, without a "+" tag, and for Gmail without dots), so one mailbox is one account. MapGauge sends you no other email. MapGauge's owner gets an email (also through Resend) with your address when your account is first verified, and if an account is used on more than 5 devices in 30 days, so shared accounts can be spotted; nothing is blocked.</p>
@@ -130,6 +130,7 @@
             <tr><td><code>POST /v1/auth/sign-out</code></td><td>When you sign out</td><td>Your session token, which the server then ends.</td></tr>
             <tr><td><code>POST /v1/scans</code></td><td>When you click <strong>Start scan</strong></td><td>Your session token, the keyword you typed, the business's map position, the grid size and area width, the business's country (if MapGauge read it), and the business's Google IDs (place ID and CID), so the server can find it in the results. No other business details, no report, no browsing data.</td></tr>
             <tr><td><code>POST /v1/scans/&hellip;/run</code></td><td>While the scan runs</td><td>Your session token, the scan's ID and the grid positions (row and column) of up to 5 points.</td></tr>
+            <tr><td><code>POST /v1/scans/&hellip;/spot</code></td><td>When you click a place on a finished scan's map with <strong>+ One spot</strong> (Pro)</td><td>Your session token, the scan's ID and the map position you clicked.</td></tr>
             <tr><td><code>GET /v1/scans/&hellip;</code>, <code>&hellip;/previous</code>, <code>&hellip;/summaries</code></td><td>To show a scan's results again, and to compare it with your earlier scans of the same settings</td><td>Your session token and the scan's ID.</td></tr>
             <tr><td><code>POST /v1/scans/&hellip;/baseline</code></td><td>When you click <strong>Set as baseline</strong> (Pro)</td><td>Your session token and the scan's ID.</td></tr>
             <tr><td><code>GET</code> and <code>POST /v1/scans/&hellip;/notes</code>, <code>DELETE /v1/notes/&hellip;</code></td><td>When you open the trend chart, save a note or delete one (Pro)</td><td>Your session token, the scan's ID, and for a new note its date and text (up to 200 characters).</td></tr>
@@ -162,7 +163,7 @@
         <li><strong>Pro:</strong> for a linked purchase, a SHA-256 hash of its licence key (never the key itself), Gumroad's sale ID, whether it is active (or why not), its points period and when it was last checked. Kept with your account.</li>
         <li><strong>Free Pro reports:</strong> the trial key of each business included for your account (a one-way hash, never its Google ID), the device ID of the audit and when. They never expire, so these are kept with your account.</li>
         <li><strong>Points and the free scan:</strong> the points each scan charged and refunded (failed spots give their points back), and which account, device ID and business (Google CID) used the free scan. Kept with your account.</li>
-        <li><strong>Grid scan results, 90 days:</strong> each point's position, result state, the business's position there and the up to 20 results DataForSEO returned. Your earlier scans can be shown again and compared during that time; a repeat of the same scan within 24 hours shows the saved answer without using points.</li>
+        <li><strong>Grid scan results, 90 days:</strong> each point's position (including any extra place added with "+ One spot"), result state, the business's position there and the up to 20 results DataForSEO returned. Your earlier scans can be shown again and compared during that time; a repeat of the same scan within 24 hours shows the saved answer without using points.</li>
         <li><strong>Grid scan settings, 12 months:</strong> the keyword, map position, grid size, area, country and the business's Google IDs, then removed; after that a scan keeps only its ID, your account, its number of points, its cost and its date, for 13 months.</li>
         <li><strong>Scan summaries, 12 months:</strong> each finished scan's three numbers (Top 3 share, average rank where found, area average), for the comparisons and the trend chart.</li>
         <li><strong>Scan presets:</strong> the business (Google CID), keyword, grid size, area and centre that group your scans of the same settings, and which scan is the baseline. Deleted 12 months after its last scan.</li>

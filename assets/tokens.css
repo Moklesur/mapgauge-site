@@ -39,10 +39,6 @@
   /* Space, radius, shadow */
   --mg-s1: 4px; --mg-s2: 8px; --mg-s3: 12px; --mg-s4: 16px; --mg-s5: 24px; --mg-s6: 32px;
   --mg-r-sm: 6px; --mg-r-md: 10px; --mg-r-lg: 14px; --mg-r-pill: 999px;
-  /* Mini score rings (the Audit profile pill and box): size, stroke (in the 36-unit viewBox) and the number
-     inside. Sized so a 3-digit score ("100") keeps clear space inside the ring. */
-  --mg-ring-sm: 36px; --mg-ring-md: 40px; --mg-ring-stroke: 3;
-  --mg-ring-text-sm: 10px; --mg-ring-text-md: var(--mg-text-xs);
   /* The Audit profile bar on Google Maps: its width when there is no panel to follow (Google's panel is about 408 px). */
   --mg-bar-width: 408px;
   --mg-shadow: 0 1px 2px rgba(16,24,40,.06), 0 4px 12px rgba(16,24,40,.08);
